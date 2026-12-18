@@ -43,8 +43,8 @@ var BackgroundLayer = me.ImageLayer.extend({
     init: function(image, z, speed) {
         var settings = {};
         settings.name = image;
-        settings.width = 900;
-        settings.height = 600;
+        settings.width = 450;
+        settings.height = 800;
         settings.image = image;
         settings.z = z;
         settings.ratio = 1;
