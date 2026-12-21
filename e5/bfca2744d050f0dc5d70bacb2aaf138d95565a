@@ -1,0 +1,19 @@
+js/entities/entities.js
+  s_abd7c6564a4746::t_f8a3612ff9bdcc 44-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e5bfca2744d050f0dc5d70bacb2aaf138d95565a",
+  "prompts": {},
+  "sessions": {
+    "s_abd7c6564a4746": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b83e03ba-9f27-4255-8c10-e02701f9bc9d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Parashar420 <parashar.parab@internetbrands.com>"
+    }
+  }
+}
