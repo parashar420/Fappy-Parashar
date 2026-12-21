@@ -41,6 +41,8 @@ game.BirdEntity = me.Entity.extend({
         if (!game.data.start) {
             return this._super(me.Entity, 'update', [dt]);
         }
+        // keep the wings flapping while the game runs
+        this.renderable.update(dt);
         this.renderable.currentTransform.identity();
         if (me.input.isKeyPressed('fly')) {
             me.audio.play('wing');
